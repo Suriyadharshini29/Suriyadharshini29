@@ -1,138 +1,248 @@
 
+<!-- ========== ANIMATED HEADER ========== -->
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=25&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8;500%2B+Days+of+Coding+Consistency+%F0%9F%94%A5](https://readme-typing-svg.demolab.com?font=Space+Grotesk\&weight=600\&size=25\&duration=2500\&pause=900\&color=67E8F9\&center=true\&vCenter=true\&width=700\&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8;500%2B+Days+of+Coding+Consistency+%F0%9F%94%A5)" /> \</p>
+<div align="center">
 
-\<h2 align="center">✦ ABOUT ME ✦\</h2>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:764ba2,100:00d4ff&height=230&section=header&text=Suriyadharshini%20P&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%20%7C%20FULL%20STACK%20%7C%20PYTHON%20DEVELOPER&descAlignY=60&descSize=17&animation=fadeIn" width="100%"/>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Passionate-Developer-a78bfa?style=for-the-badge](https://img.shields.io/badge/Passionate-Developer-a78bfa?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Creative-Thinker-67e8f9?style=for-the-badge](https://img.shields.io/badge/Creative-Thinker-67e8f9?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Always-Learning-ff79c6?style=for-the-badge](https://img.shields.io/badge/Always-Learning-ff79c6?style=for-the-badge)"/> \</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=750&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Python+Programmer+%F0%9F%90%8D;Turning+Ideas+Into+Reality+%E2%9C%A8;500%2B+Days+of+Coding+Consistency+%F0%9F%94%A5" />
 
-\<h3 align="center">👩🏻‍💻 Building • Learning • Innovating\</h3>
+<br/>
 
-\<p align="center">   I'm \<b>Suriyadharshini P\</b>, a B.Tech Artificial Intelligence and Data Science student at KIT, Coimbatore.   \<br>\<br>   I love transforming ideas into practical applications through   \<b>Full Stack Development, Python and Artificial Intelligence.\</b>   \<br>\<br>   🚀 Exploring new technologies\<br>   💡 Building real-world projects\<br>   🧠 Improving problem-solving skills\<br>   🔥 Maintaining a 500+ day CodeChef coding streak \</p>
+<img src="https://img.shields.io/badge/Passionate-Developer-a78bfa?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Creative-Thinker-00bcd4?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Always-Learning-ff69b4?style=for-the-badge"/>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:764ba2,100:67e8f9&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:764ba2,100:67e8f9\&height=3\&section=header)"/> \</p>
-
-\<h3 align="center">⚡ MY DEVELOPER MINDSET\</h3>
-
-\<p align="center">
-&#x20; \<i>"Dream. Code. Debug. Repeat. Make it happen."\</i>
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://komarev.com/ghpvc/?username=Suriyadharshini29&label=PROFILE+VISITORS&color=8b5cf6&style=for-the-badge](https://komarev.com/ghpvc/?username=Suriyadharshini29\&label=PROFILE+VISITORS\&color=8b5cf6\&style=for-the-badge)"/>
-\</p>
+</div>
 
 ---
 
+<!-- ========== ABOUT ME ========== -->
 
-## 💫 About Me
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-- 🎓 B.Tech Artificial Intelligence and Data Science Student at KIT, Coimbatore.
-- 💻 Interested in Full Stack Development and Artificial Intelligence.
-- 🤖 Exploring Machine Learning and Deep Learning.
-- 🐍 Passionate about Python Programming.
-- 🔥 Completed 500+ days of CodeChef problem-solving consistency.
-- 🚀 Always learning, building and improving!
+<img align="right" width="240" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
+
+👋 Hi! I'm **Suriyadharshini P**
+
+🎓 B.Tech Artificial Intelligence and Data Science student at **KIT, Coimbatore**.
+
+💻 Interested in Full Stack Development and Software Engineering.
+
+🤖 Exploring Artificial Intelligence, Machine Learning and Deep Learning.
+
+🐍 Passionate about Python Programming and problem-solving.
+
+🔥 Maintained a **500+ days CodeChef coding streak**.
+
+🚀 I enjoy building applications, exploring new technologies and transforming ideas into practical solutions.
+
+<br clear="right"/>
 
 ---
 
-## 🛠️ Tech Stack
+<!-- ========== TECH STACK ========== -->
+
+<h2 align="center">⚡ TECH STACK & TOOLS</h2>
+
+<h3 align="center">Programming Languages</h3>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,html,css,js,react,nodejs,mysql,firebase,mongodb,git,github,vscode" />
+<img src="https://skillicons.dev/icons?i=python,java,c,cpp"/>
+</p>
+
+<h3 align="center">Frontend Development</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=html,css,js,react"/>
+</p>
+
+<h3 align="center">Backend & Database</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql,firebase"/>
+</p>
+
+<h3 align="center">Tools & Platforms</h3>
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode"/>
 </p>
 
 ---
 
-## 🚀 Featured Projects
+<!-- ========== PROJECTS ========== -->
 
-### 📚 Personalized Study Material Generator
-An AI-powered application designed to generate personalized study materials and learning resources.
+<h2 align="center">🚀 FEATURED PROJECTS</h2>
 
-**Technologies:** React, AI, Gemini API, PDF
+<table>
+<tr>
+<td width="50%">
 
-[🔗 View Project](https://github.com/Suriyadharshini29/Study-Material-Generator)
+<h3 align="center">📚 Study Material Generator</h3>
 
-### 💼 Job Search and Application Management System
-A full-stack application for browsing job opportunities, managing applications and tracking job status.
+AI-powered application designed to generate personalized study materials and learning resources.
 
-**Technologies:** MERN Stack, Firebase
+**Tech:** React, Gemini API, PDF
 
-[🔗 Explore GitHub](https://github.com/Suriyadharshini29)
+<div align="center">
 
-### 🧠 AI Wound Analysis System
-An AI-based project focused on analyzing wound images using image processing and deep learning.
+<a href="https://github.com/Suriyadharshini29/Study-Material-Generator">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-8A2BE2?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**Technologies:** Python, Deep Learning, Image Processing
+</div>
+
+</td>
+<td width="50%">
+
+<h3 align="center">💼 Job Search System</h3>
+
+Full-stack job search and application management platform with authentication and application tracking.
+
+**Tech:** MERN Stack, Firebase
+
+<div align="center">
+
+<a href="https://github.com/Suriyadharshini29">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-00BCD4?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+<tr>
+<td colspan="2">
+
+<h3 align="center">🧠 AI Wound Analysis System</h3>
+
+AI-based wound image classification project using image processing and deep learning.
+
+**Tech:** Python, Deep Learning, Image Processing
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 💼 Internship Experience
+<!-- ========== INTERNSHIPS ========== -->
 
-- **Oasis Infobyte** – Python Programming Intern
-- **Webstack Academy** – MERN Stack Development Intern
+<h2 align="center">💼 INTERNSHIP EXPERIENCE</h2>
 
----
-
-## 🏆 Achievements
-
-- 🔥 500+ Days CodeChef Problem-Solving Streak
-- 💡 Participated in a 24-Hour Hackathon
-- 🌟 Salesforce Trailblazer – Innovator Rank
+| Organization | Role |
+|:---|:---|
+| LearnLogicify Technologies | MERN Stack Intern |
+| Oasis Infobyte | Python Programming Intern |
+| Webstack Academy | MERN Stack Development Intern |
 
 ---
 
-## 📜 Certifications
+<!-- ========== ACHIEVEMENTS ========== -->
+
+<h2 align="center">🏆 ACHIEVEMENTS & MILESTONES</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/500%2B-DAYS%20CODING%20STREAK-orange?style=for-the-badge&logo=codechef"/>
+
+<br/><br/>
+
+| Achievement | Recognition |
+|:---|:---|
+| 🔥 CodeChef | 500+ Days Coding Streak |
+| 🥈 KIT | Second Prize – Annual Day Competition |
+| 💡 Hackathon | Participated in 24-Hour Hackathon |
+| 🌟 Salesforce | Trailblazer Innovator Rank |
+
+</div>
+
+---
+
+<!-- ========== CERTIFICATIONS ========== -->
+
+<h2 align="center">📜 CERTIFICATIONS & LEARNING</h2>
 
 - Google – Foundations of Cybersecurity
 - Cisco – Introduction to Cybersecurity
+- Cisco – Operating System Fundamentals
 - Cisco – Python Essentials 1 & 2
 - AWS – Solutions Architect coursework
-- Infosys Springboard – Java Programming
+- Infosys Springboard – Java Programming Fundamentals
+- Infosys Springboard – Java 11 Beyond Basics
+- Infosys Springboard – NLP Fundamentals
 - Coursera – Artificial Intelligence Essentials
+- Coursera – Introduction to Cyber Attacks
+- Coursera – HTML, CSS and JavaScript
 - GUVI – Data Engineering and Big Data
+- TATA Forage – Cybersecurity Analyst Job Simulation
+- JPMorgan Chase Forage – Quantitative Research Job Simulation
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ========== GITHUB STATISTICS ========== -->
 
-<p align="center">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Suriyadharshini29&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Suriyadharshini29&theme=tokyonight&hide_border=true" />
-</p>
+<h2 align="center">📊 GITHUB STATISTICS</h2>
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suriyadharshini29&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+<div align="center">
 
----
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Suriyadharshini29&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
 
-## 🐍 Contribution Activity
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=Suriyadharshini29&theme=tokyonight&hide_border=true"/>
 
-<p align="center">
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
+<br/><br/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suriyadharshini29&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</div>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ========== CONTRIBUTION SNAKE ========== -->
+
+<h2 align="center">🐍 MY CONTRIBUTION JOURNEY</h2>
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+
+</div>
+
+---
+
+<!-- ========== CONNECT ========== -->
+
+<h2 align="center">🌐 LET'S CONNECT</h2>
 
 <p align="center">
+
 <a href="https://github.com/Suriyadharshini29">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
+
 <a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="mailto:suriyadharshini29@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
+
 </p>
 
-<p align="center">
-### ✨ "Consistency turns small efforts into extraordinary achievements."
-</p>
+---
 
-<p align="center">
-⭐ Thanks for visiting my profile! Let's connect and build something amazing.
-</p>
+<div align="center">
+
+<h3>💜 DREAM BIG. BUILD SMART. STAY CONSISTENT.</h3>
+
+<i>"Great things are built one line of code at a time."</i>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:764ba2,100:090979&height=120&section=footer"/>
+
+**Thanks for visiting my profile! ✨**
+
+</div>
