@@ -1,12 +1,29 @@
-# ✨ Hey, I'm Suriyadharshini P!
 
-### 👩🏻‍💻 AI & Data Science Student | Full Stack Developer | Python Programmer
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=AI+%26+Data+Science+Student;Full+Stack+Developer;Python+Programmer;Problem+Solver;500%2B+Days+of+CodeChef+Consistency" />
-</p>
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=25&duration=2500&pause=900&color=67E8F9&center=true&vCenter=true&width=700&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8;500%2B+Days+of+Coding+Consistency+%F0%9F%94%A5](https://readme-typing-svg.demolab.com?font=Space+Grotesk\&weight=600\&size=25\&duration=2500\&pause=900\&color=67E8F9\&center=true\&vCenter=true\&width=700\&lines=Hey+there!+Welcome+to+my+profile+%F0%9F%91%8B;AI+%26+Data+Science+Student+%F0%9F%A4%96;Full+Stack+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Reality+%E2%9C%A8;500%2B+Days+of+Coding+Consistency+%F0%9F%94%A5)" /> \</p>
+
+\<h2 align="center">✦ ABOUT ME ✦\</h2>
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Passionate-Developer-a78bfa?style=for-the-badge](https://img.shields.io/badge/Passionate-Developer-a78bfa?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Creative-Thinker-67e8f9?style=for-the-badge](https://img.shields.io/badge/Creative-Thinker-67e8f9?style=for-the-badge)"/>   \<img src="[https://img.shields.io/badge/Always-Learning-ff79c6?style=for-the-badge](https://img.shields.io/badge/Always-Learning-ff79c6?style=for-the-badge)"/> \</p>
+
+\<h3 align="center">👩🏻‍💻 Building • Learning • Innovating\</h3>
+
+\<p align="center">   I'm \<b>Suriyadharshini P\</b>, a B.Tech Artificial Intelligence and Data Science student at KIT, Coimbatore.   \<br>\<br>   I love transforming ideas into practical applications through   \<b>Full Stack Development, Python and Artificial Intelligence.\</b>   \<br>\<br>   🚀 Exploring new technologies\<br>   💡 Building real-world projects\<br>   🧠 Improving problem-solving skills\<br>   🔥 Maintaining a 500+ day CodeChef coding streak \</p>
+
+\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:764ba2,100:67e8f9&height=3&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0:764ba2,100:67e8f9\&height=3\&section=header)"/> \</p>
+
+\<h3 align="center">⚡ MY DEVELOPER MINDSET\</h3>
+
+\<p align="center">
+&#x20; \<i>"Dream. Code. Debug. Repeat. Make it happen."\</i>
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Suriyadharshini29&label=PROFILE+VISITORS&color=8b5cf6&style=for-the-badge](https://komarev.com/ghpvc/?username=Suriyadharshini29\&label=PROFILE+VISITORS\&color=8b5cf6\&style=for-the-badge)"/>
+\</p>
 
 ---
+
 
 ## 💫 About Me
 
@@ -52,7 +69,6 @@ An AI-based project focused on analyzing wound images using image processing and
 
 ## 💼 Internship Experience
 
-- **LearnLogicify Technologies** – MERN Stack Intern
 - **Oasis Infobyte** – Python Programming Intern
 - **Webstack Academy** – MERN Stack Development Intern
 
@@ -61,7 +77,6 @@ An AI-based project focused on analyzing wound images using image processing and
 ## 🏆 Achievements
 
 - 🔥 500+ Days CodeChef Problem-Solving Streak
-- 🥈 Second Prize – KIT Annual Day Competition
 - 💡 Participated in a 24-Hour Hackathon
 - 🌟 Salesforce Trailblazer – Innovator Rank
 
