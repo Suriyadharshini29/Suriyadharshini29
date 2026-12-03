@@ -133,7 +133,6 @@ AI-based wound image classification project using image processing and deep lear
 
 | Organization | Role |
 |:---|:---|
-| LearnLogicify Technologies | MERN Stack Intern |
 | Oasis Infobyte | Python Programming Intern |
 | Webstack Academy | MERN Stack Development Intern |
 
@@ -152,7 +151,6 @@ AI-based wound image classification project using image processing and deep lear
 | Achievement | Recognition |
 |:---|:---|
 | 🔥 CodeChef | 500+ Days Coding Streak |
-| 🥈 KIT | Second Prize – Annual Day Competition |
 | 💡 Hackathon | Participated in 24-Hour Hackathon |
 | 🌟 Salesforce | Trailblazer Innovator Rank |
 
